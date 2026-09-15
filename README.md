@@ -1,45 +1,32 @@
 # Hassan Gebril
 
-AI and Data Science student building practical machine-learning systems across computer vision, NLP, tabular modeling, and model deployment.
+Artificial Intelligence student specializing in Data Science at AASTMT (expected graduation: 2027).
+I build and study data, ML and AI systems, with a focus on reproducible workflows, clear
+interfaces, testing, and honest evaluation rather than collecting technology names.
 
-- B.Sc. in Artificial Intelligence, Data Science Department at AASTMT (expected 2027)
-- Former AI Engineering Intern at Cellula Technologies
-- Based in Alexandria, Egypt; open to remote work and relocation
-- Interested in AI Engineering, Machine Learning, Data Science, and Data Engineering roles
-- Contact: [LinkedIn](https://www.linkedin.com/in/hassang04/) | [Portfolio](https://hassang04.github.io/) | [Email](mailto:hassangebrill2004@gmail.com)
+[Portfolio](https://hassang04.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/hassang04/) · [Email](mailto:hassangebrill2004@gmail.com)
 
-## Selected work
+## Engineering work
 
-### [Flood Detection](https://github.com/HassanG04/River-Flood-Prediction)
+| Focus | Project | What to inspect |
+|---|---|---|
+| Data engineering | [Supermarket ETL](https://github.com/HassanG04/DEPI_TASKS) | Schema validation, reject records, deduplication, financial reconciliation, repeatable CSV/JSON outputs |
+| ML systems + SQL | [Hotel cancellations](https://github.com/HassanG04/Hotel-Cancellation-Prediciton) | Reusable training, native XGBoost artifact, FastAPI validation, relational prediction lineage, Alembic migrations |
+| ML serving | [Fare prediction](https://github.com/HassanG04/Uber-Fare-Prediction) | Real ONNX Runtime inference, validated Express API, React interface, model version and latency |
+| Reproducible ML | [Heart model](https://github.com/HassanG04/heart-detection-model) | Train-only imputation, fixed feature schema, baseline comparison, held-out evaluation, native UBJ export |
+| NLP | [Toxic-content LSTM](https://github.com/HassanG04/Cellula_LSTM_Week1) | Isolated data splits, train-only tokenizer, early stopping, per-class evaluation and rare-class limitations |
+| AI retrieval | [Code RAG](https://github.com/HassanG04/RAG_Cellula_Week_3) | Retriever/generator separation, source-grounded prompts, retrieval evaluation and failure cases |
+| AI agents | [Context agent](https://github.com/HassanG04/cellula_NLP_week6_and_week7) | Validated Ollama structured outputs, bounded routing, Wikipedia fallback, safe provider failures |
+| Computer vision | [Flood segmentation](https://github.com/HassanG04/River-Flood-Prediction) | Strict image/mask pairing, U-Net training, held-out IoU, checkpoint loading, honest unavailable-model responses |
 
-Satellite-image segmentation pipeline using a lightweight U-Net variant. Reached 0.741 validation mIoU on 306 labeled image-mask pairs.
+Each repository documents its supported execution path and verification limits. Tests and
+workflow files are engineering evidence; they do not imply production usage or a successful
+cloud deployment. Historical notebook scores are distinguished from newly measured runs.
+Healthcare and moderation models are educational demonstrations, not decision systems.
 
-### [Heart Disease Prediction](https://github.com/HassanG04/yet_another_heart_disease_application)
+## Current direction
 
-Leakage-controlled, multi-hospital ML pipeline with MICE imputation, Optuna tuning, calibrated decision thresholds, stacking, and SHAP explanations. Reached 0.92 AUC and 85% recall on held-out data.
-
-### [Twitter Emoji Predictor](https://github.com/HassanG04/Emoji_Recognition)
-
-Fine-tuned DistilBERT for multiclass emoji prediction and deployed it through Django for real-time inference. Improved test accuracy from a 71.6% TF-IDF baseline to 93.1%.
-
-### [Shoplifting Detection](https://github.com/HassanG04/ShopLifting_Detection)
-
-CCTV-video pipeline combining YOLOv8 person and action detection with MobileNetV3-Small and BiGRU temporal classification, supported by strict train-validation-test separation.
-
-### [Cancerous Cell Detection](https://github.com/HassanG04/cancer_cell_detection)
-
-Validated 220,025 labeled images, removed 1,645 low-quality samples, and trained a ResNet18-ViT ensemble that reached 96.21% validation accuracy.
-
-## Technical focus
-
-**Programming:** Python, C++, JavaScript, SQL  
-**Machine learning:** PyTorch, scikit-learn, XGBoost, LightGBM, CatBoost, Hugging Face Transformers, YOLOv8, OpenCV, SHAP, Optuna  
-**Data and deployment:** pandas, NumPy, MongoDB Atlas, Django, Flask, REST APIs, model serving  
-**Tools:** Git, GitHub, LaTeX
-
-## Currently developing
-
-- Data-engineering workflows and stronger SQL foundations
-- Power BI dashboards and business-facing data storytelling
-- Reproducible ML experiments, testing, and production-oriented deployment
-
+Depth in Python, data validation, SQL/data modeling, reproducible ML, APIs and AI evaluation.
+PostgreSQL is used where relationships and transactional lineage justify it. Small batch
+projects remain simple: no Spark, warehouse, orchestration platform or database solely for
+résumé coverage. Cloud, distributed processing and large-scale evaluation remain growth areas.
